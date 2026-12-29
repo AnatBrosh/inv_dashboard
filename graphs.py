@@ -142,7 +142,7 @@ with col3:
 
             fig_laptops = px.bar(
                 school_counts,
-                #x="בית ספר",
+                x="בית ספר",
                 y="כמות",
                 text="כמות",
                 title="מחשבים ניידים",
@@ -155,7 +155,7 @@ with col3:
                     x=1,
                     xanchor="right",
                 ),
-                #xaxis_title="מוסד",
+                xaxis_title="מוסד",
                 yaxis_title="כמות",
                 hoverlabel=dict(align="right"),
             )
@@ -184,7 +184,7 @@ with col4:
 
             fig_stations = px.bar(
                 school_counts,
-                #x="בית ספר",
+                x="בית ספר",
                 y="כמות",
                 text="כמות",
                 title="מחשבים נייחים",
@@ -197,7 +197,7 @@ with col4:
                     x=1,
                     xanchor="right",
                 ),
-                #xaxis_title="מוסד",
+                xaxis_title="מוסד",
                 yaxis_title="כמות",
                 hoverlabel=dict(align="right"),
             )
