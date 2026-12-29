@@ -155,7 +155,7 @@ with col3:
                     x=1,
                     xanchor="right",
                 ),
-                xaxis_title="מוסד",
+                #xaxis_title="מוסד",
                 yaxis_title="כמות",
                 hoverlabel=dict(align="right"),
             )
@@ -197,7 +197,7 @@ with col4:
                     x=1,
                     xanchor="right",
                 ),
-                xaxis_title="מוסד",
+                #xaxis_title="מוסד",
                 yaxis_title="כמות",
                 hoverlabel=dict(align="right"),
             )
