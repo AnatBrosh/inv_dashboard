@@ -142,7 +142,7 @@ with col3:
 
             fig_laptops = px.bar(
                 school_counts,
-                x="בית ספר",
+                #x="בית ספר",
                 y="כמות",
                 text="כמות",
                 title="מחשבים ניידים",
@@ -184,7 +184,7 @@ with col4:
 
             fig_stations = px.bar(
                 school_counts,
-                x="בית ספר",
+                #x="בית ספר",
                 y="כמות",
                 text="כמות",
                 title="מחשבים נייחים",
