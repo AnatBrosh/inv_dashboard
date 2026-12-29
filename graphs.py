@@ -145,18 +145,18 @@ with col3:
                 x="בית ספר",
                 y="כמות",
                 text="כמות",
-                title="התפלגות מחשבים ניידים לפי בית ספר",
+                title="מחשבים ניידים",
             )
 
             fig_laptops.update_traces(textposition="outside")
             fig_laptops.update_layout(
                 title=dict(
-                    text="מספר מחשבים ניידים לפי בית ספר",
+                    text="מחשבים ניידים",
                     x=1,
                     xanchor="right",
                 ),
                 xaxis_title="מוסד",
-                yaxis_title="כמות מחשבים ניידים",
+                yaxis_title="כמות",
                 hoverlabel=dict(align="right"),
             )
 
@@ -187,18 +187,18 @@ with col4:
                 x="בית ספר",
                 y="כמות",
                 text="כמות",
-                title="התפלגות מחשבים נייחים לפי בית ספר",
+                title="מחשבים נייחים",
             )
 
             fig_stations.update_traces(textposition="outside")
             fig_stations.update_layout(
                 title=dict(
-                    text="מספר מחשבים נייחים לפי בית ספר",
+                    text="מחשבים נייחים",
                     x=1,
                     xanchor="right",
                 ),
                 xaxis_title="מוסד",
-                yaxis_title="כמות מחשבים נייחים",
+                yaxis_title="כמות",
                 hoverlabel=dict(align="right"),
             )
 
