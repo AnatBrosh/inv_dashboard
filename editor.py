@@ -203,3 +203,22 @@ if save_clicked:
 if graphs_clicked:
     st.session_state["edited_df"] = edited_df.copy()
     st.switch_page("graphs.py")
+
+    st.subheader("🚨 התראות ובקרה")
+
+### התראות
+# הגדרת התאריך של היום ללא שעה, להשוואה מדויקת
+today = pd.Timestamp.today().normalize()
+soon_threshold = today + pd.Timedelta(days=30)
+
+# 1. בדיקת ציוד חסר ספק
+if MANUFACTURER_COL in df.columns:
+    supplier_series = df[MANUFACTURER_COL].fillna("").astype(str).str.strip()
+    missing_supplier_df = df[supplier_series == ""]
+
+    if not missing_supplier_df.empty:
+        st.warning(f"⚠️ נמצאו **{len(missing_supplier_df)}** פריטים ללא ספק משויך.")
+        with st.expander("הצג את הפריטים ללא ספק"):
+            st.dataframe(missing_supplier_df, use_container_width=True)
+    else:
+        st.success("✅ לכל הפריטים במלאי משויך ספק.")
